@@ -1,0 +1,13 @@
+[project]
+name = "drone-pid-ga"
+version = "0.1.0"
+description = "Self-tuning 2D drone simulation using PID + Genetic Algorithm"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame>=2.5.0",
+    "numpy>=1.26.0",
+]
+
+[project.scripts]
+drone = "drone_pid_ga.main:main"
